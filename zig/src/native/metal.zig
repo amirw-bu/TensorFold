@@ -31,6 +31,7 @@ const gibBytes = metal_shared.gibBytes;
 pub const backends: []const []const u8 = &.{"metal"};
 pub const metal4 = true;
 pub const planMetal = @import("metal_plan.zig").run;
+pub const fit = @import("fit_metal.zig");
 /// `tensorfold device`: the share of RAM the load limit grants (cache_fit's ceiling).
 pub const load_share_percent: u64 = cache_fit.SHARE_PERCENT;
 pub const serves: []const []const u8 = &.{ "--checkpoint-slots", "--spill-gib", "--mtp-drafts", "--mtp-confidence" };
